@@ -80,3 +80,6 @@ for item,price in price_list.items():
     discounted_price_list[item] = price*0.9 
 print(f"Previous price was: {price_list}") #Previous price was: {'Cha': 15, 'Biri': 20, 'Pan': 12, 'milk': 22}
 print(f"Now Updated Discount Price is: {discounted_price_list}") #Now Updated Discount Price is: {'Cha': 13.5, 'Biri': 18.0, 'Pan': 10.8, 'milk': 19.8}
+
+
+#x
