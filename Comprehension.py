@@ -82,7 +82,7 @@ print(f"Previous price was: {price_list}") #Previous price was: {'Cha': 15, 'Bir
 print(f"Now Updated Discount Price is: {discounted_price_list}") #Now Updated Discount Price is: {'Cha': 13.5, 'Biri': 18.0, 'Pan': 10.8, 'milk': 19.8}
 
 
-#x
+#xxx
 
 
 
